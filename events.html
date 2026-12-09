@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Workshops | Bean Boutique</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" />
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN
+                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
+            aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="coffee.html">Coffee</a><a href="equipment.html">Equipment</a><a class="active"
+                href="events.html">Events</a><a href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket <span class="cart-count">0</span></a></nav>
+    </header>
+    <main>
+        <section class="page-hero events-hero">
+            <div>
+                <p class="eyebrow">LEARN SOMETHING NEW</p>
+                <h1>Better together, <em>over coffee.</em></h1>
+                <p>Join a tasting, learn a brewing technique or meet fellow coffee lovers.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">UPCOMING GATHERINGS</p>
+                    <h2>Save a <em>place.</em></h2>
+                </div>
+            </div>
+            <div class="event-list">
+                <article class="event-card">
+                    <div class="event-date"><strong>22</strong><span>NOV</span></div>
+                    <div>
+                        <p class="eyebrow">TASTING • 10:00 AM</p>
+                        <h3>Discovering Single Origins</h3>
+                        <p>Compare coffees from different growing regions and learn how origin shapes flavour.</p>
+                    </div><span class="event-length">90 MIN</span>
+                </article>
+                <article class="event-card">
+                    <div class="event-date"><strong>29</strong><span>NOV</span></div>
+                    <div>
+                        <p class="eyebrow">WORKSHOP • 2:00 PM</p>
+                        <h3>Pour-over Fundamentals</h3>
+                        <p>Practice grind size, water control and pouring technique with our brewing team.</p>
+                    </div><span class="event-length">60 MIN</span>
+                </article>
+                <article class="event-card">
+                    <div class="event-date"><strong>06</strong><span>DEC</span></div>
+                    <div>
+                        <p class="eyebrow">COMMUNITY • 11:00 AM</p>
+                        <h3>Meet the Roaster</h3>
+                        <p>Talk roasting, sourcing and the decisions behind a well-balanced cup.</p>
+                    </div><span class="event-length">60 MIN</span>
+                </article>
+            </div>
+        </section>
+        <section class="section form-section">
+            <div>
+                <p class="eyebrow">JOIN THE NEXT SESSION</p>
+                <h2>Reserve your <em>place.</em></h2>
+                <p>Complete the form and your email application will open with the event details.</p>
+            </div>
+            <form class="signup-form" id="event-form"><label for="event-name">Event</label><select id="event-name"
+                    name="event" required>
+                    <option value="">Choose an event</option>
+                    <option>Discovering Single Origins — 22 November</option>
+                    <option>Pour-over Fundamentals — 29 November</option>
+                    <option>Meet the Roaster — 6 December</option>
+                </select>
+                <div class="form-row">
+                    <div><label for="first-name">First name</label><input id="first-name" name="firstName"
+                            autocomplete="given-name" required></div>
+                    <div><label for="last-name">Last name</label><input id="last-name" name="lastName"
+                            autocomplete="family-name" required></div>
+                </div><label for="email">Email address</label><input id="email" name="email" type="email"
+                    autocomplete="email" required><button class="button" type="submit">Register by email</button>
+                <p class="form-note">Prototype only: registration is prepared in your email application; no data is
+                    stored on a server.</p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div>
+            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+            <p>Good coffee. Every day.</p>
+        </div>
+        <div class="footer-links">
+            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
+                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
+                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
+                    class="fa-brands fa-instagram"></i></a>
+        </div>
+        <small>© 2026 Bean Boutique.</small>
+    </footer>
+    <div class="cookie-notice" role="region" aria-label="Privacy notice">
+        <p>
+            We use essential browser storage to remember your basket. No payment
+            details are collected.
+        </p>
+        <button class="cookie-accept">Got it</button>
+    </div>
+</body>
+
+</html>

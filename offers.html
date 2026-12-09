@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers & Subscriptions | Bean Boutique</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" />
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN
+                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
+            aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
+                href="coffee.html">Coffee</a><a href="equipment.html">Equipment</a><a href="events.html">Events</a><a
+                class="active" href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket <span class="cart-count">0</span></a></nav>
+    </header>
+    <main>
+        <section class="page-hero offers-hero">
+            <div>
+                <p class="eyebrow">A BETTER COFFEE ROUTINE</p>
+                <h1>Good things, <em>on repeat.</em></h1>
+                <p>Explore simple subscription ideas and special offers for your coffee routine.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">COFFEE, DELIVERED</p>
+                    <h2>Choose your <em>rhythm.</em></h2>
+                </div>
+                <p class="lead small-lead">Prototype subscription plans — choose a level to see what could be included.
+                </p>
+            </div>
+            <div class="plan-grid">
+                <article class="plan-card">
+                    <p class="eyebrow">FOR THE CURIOUS</p>
+                    <h3>Discovery</h3>
+                    <p class="plan-price">$18 <small>/ month</small></p>
+                    <p>A rotating coffee selection to help you explore new flavours.</p>
+                    <ul>
+                        <li>One 250g coffee bag</li>
+                        <li>Monthly tasting notes</li>
+                        <li>Brewing recommendations</li>
+                    </ul><button class="button plan-select" data-plan="Discovery">Choose Discovery</button>
+                </article>
+                <article class="plan-card featured-plan"><span class="product-tag">MOST POPULAR</span>
+                    <p class="eyebrow">FOR THE DAILY BREWER</p>
+                    <h3>Everyday</h3>
+                    <p class="plan-price">$32 <small>/ month</small></p>
+                    <p>Your dependable favourites, delivered with a little variety.</p>
+                    <ul>
+                        <li>Two 250g coffee bags</li>
+                        <li>Choice of whole bean or ground</li>
+                        <li>Early access to new blends</li>
+                    </ul><button class="button plan-select" data-plan="Everyday">Choose Everyday</button>
+                </article>
+                <article class="plan-card">
+                    <p class="eyebrow">FOR THE ENTHUSIAST</p>
+                    <h3>Connoisseur</h3>
+                    <p class="plan-price">$48 <small>/ month</small></p>
+                    <p>A deeper dive into distinctive coffees and limited releases.</p>
+                    <ul>
+                        <li>Three 250g coffee bags</li>
+                        <li>Limited seasonal selections</li>
+                        <li>Workshop priority booking</li>
+                    </ul><button class="button plan-select" data-plan="Connoisseur">Choose Connoisseur</button>
+                </article>
+            </div>
+            <p class="plan-feedback" id="plan-feedback" aria-live="polite"></p>
+        </section>
+        <section class="callout section">
+            <div>
+                <p class="eyebrow">A FIRST TASTE</p>
+                <h2>New here? <em>Start with 10% off.</em></h2>
+                <p>Join our mailing list for news, brewing ideas and occasional offers.</p>
+            </div>
+            <form class="newsletter-form" id="newsletter-form"><label for="newsletter-email">Email address</label>
+                <div class="newsletter-row"><input id="newsletter-email" type="email" placeholder="you@example.com"
+                        required><button class="button button-light" type="submit">Sign up</button></div>
+                <p class="form-note">Demo form: your email application will open to complete signup.</p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div>
+            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+            <p>Good coffee. Every day.</p>
+        </div>
+        <div class="footer-links">
+            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
+                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
+                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
+                    class="fa-brands fa-instagram"></i></a>
+        </div>
+        <small>© 2026 Bean Boutique.</small>
+    </footer>
+    <div class="cookie-notice" role="region" aria-label="Privacy notice">
+        <p>
+            We use essential browser storage to remember your basket. No payment
+            details are collected.
+        </p>
+        <button class="cookie-accept">Got it</button>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Coffee | Bean Boutique</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" />
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN
+                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
+            aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active"
+                href="coffee.html">Coffee</a><a href="equipment.html">Equipment</a><a href="events.html">Events</a><a
+                href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i>Basket <span class="cart-count">0</span></a></nav>
+    </header>
+    <main>
+        <section class="page-hero coffee-hero">
+            <div>
+                <p class="eyebrow">THE COFFEE COLLECTION</p>
+                <h1>Find your <em>perfect cup.</em></h1>
+                <p>Distinctive origins and signature blends, selected for every kind of coffee moment.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">OUR SELECTION</p>
+                    <h2>Made to be <em>savoured.</em></h2>
+                </div>
+                <div class="search-wrap"><label for="product-search">Search coffees</label><input id="product-search"
+                        type="search" placeholder="Try “chocolate” or “espresso”"><span class="search-hint">Type to
+                        filter the catalogue</span></div>
+            </div>
+            <div class="product-grid" id="coffee-products">
+                <article class="product-card" data-search="house blend chocolate caramel balanced espresso">
+                    <div class="product-image coffee-img-1"><span class="product-tag">BESTSELLER</span></div>
+                    <div class="product-info">
+                        <p class="eyebrow">SIGNATURE BLEND</p>
+                        <h3>House No. 01</h3>
+                        <p>Chocolate, caramel and a smooth, balanced finish. A dependable everyday espresso.</p>
+                        <div class="product-bottom"><strong>$14.00</strong><button class="button add-to-cart"
+                                data-id="house01" data-name="House No. 01" data-price="14">Add to basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-search="ethiopia single origin floral citrus filter coffee">
+                    <div class="product-image coffee-img-2"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">SINGLE ORIGIN</p>
+                        <h3>Ethiopia — Yirgacheffe</h3>
+                        <p>Floral aromatics, bright citrus and a delicate tea-like body. Lovely as a filter brew.</p>
+                        <div class="product-bottom"><strong>$18.00</strong><button class="button add-to-cart"
+                                data-id="ethiopia" data-name="Ethiopia — Yirgacheffe" data-price="18">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-search="brazil nutty cocoa low acidity espresso">
+                    <div class="product-image coffee-img-3"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">SINGLE ORIGIN</p>
+                        <h3>Brazil — Cerrado</h3>
+                        <p>Sweet cocoa and roasted hazelnut with gentle acidity. Excellent in milk-based drinks.</p>
+                        <div class="product-bottom"><strong>$16.00</strong><button class="button add-to-cart"
+                                data-id="brazil" data-name="Brazil — Cerrado" data-price="16">Add to basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-search="decaf smooth caramel cocoa evening">
+                    <div class="product-image coffee-img-4"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">DECAF</p>
+                        <h3>Evening Blend</h3>
+                        <p>Comforting caramel and cocoa notes, crafted for a slower cup at any time of day.</p>
+                        <div class="product-bottom"><strong>$15.00</strong><button class="button add-to-cart"
+                                data-id="evening" data-name="Evening Blend" data-price="15">Add to basket</button></div>
+                    </div>
+                </article>
+            </div>
+            <p class="no-results" hidden>No coffees match your search. Try another keyword.</p>
+        </section>
+        <section class="callout section">
+            <div>
+                <p class="eyebrow">NOT SURE WHERE TO START?</p>
+                <h2>Let your taste <em>lead the way.</em></h2>
+                <p>Explore our brewing tips or join a tasting workshop.</p>
+            </div><a class="button button-light" href="events.html">Book a tasting</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div>
+            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+            <p>Good coffee. Every day.</p>
+        </div>
+        <div class="footer-links">
+            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
+                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
+                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
+                    class="fa-brands fa-instagram"></i></a>
+        </div>
+        <small>© 2026 Bean Boutique.</small>
+    </footer>
+    <div class="cookie-notice" role="region" aria-label="Privacy notice">
+        <p>
+            We use essential browser storage to remember your basket. No payment
+            details are collected.
+        </p>
+        <button class="cookie-accept">Got it</button>
+    </div>
+</body>
+
+</html>
