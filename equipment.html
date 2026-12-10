@@ -11,14 +11,19 @@
 </head>
 
 <body>
-    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                alt="Bean Boutique Logo" /><span>BEAN
-                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
-            aria-label="Open navigation" aria-expanded="false">☰</button>
-        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
-                href="coffee.html">Coffee</a><a class="active" href="equipment.html">Equipment</a><a
-                href="events.html">Events</a><a href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
-                    class="fa-solid fa-cart-shopping"></i> Basket <span class="cart-count">0</span></a></nav>
+    <header class="site-header">
+        <a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="coffee.html">Coffee</a><a
+                class="active" href="equipment.html">Equipment</a><a href="events.html">Events</a><a href="offers.html">Offers</a><a
+                href="contact.html">Contact</a><a href="about.html">About</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket
+                <span class="cart-count">0</span></a>
+        </nav>
     </header>
     <main>
         <section class="page-hero equipment-hero">
@@ -36,69 +41,167 @@
                 </div>
                 <p class="lead small-lead">A few well-chosen essentials can transform your daily coffee ritual.</p>
             </div>
-            <div class="product-grid">
-                <article class="product-card">
+            <div class="product-grid" id="equipment-products">
+                <article class="product-card" data-category="brewing" data-search="ceramic dripper pour over filter coffee">
                     <div class="product-image equip-img-1"></div>
                     <div class="product-info">
                         <p class="eyebrow">POUR OVER</p>
                         <h3>Ceramic Dripper</h3>
-                        <p>A simple cone dripper for a clean, balanced filter coffee. Rinse the paper filter before
-                            brewing.</p>
-                        <div class="product-bottom"><strong>$22.00</strong><button class="button add-to-cart"
-                                data-id="dripper" data-name="Ceramic Dripper" data-price="22">Add to basket</button>
+                        <p>A simple cone dripper for clean and balanced filter coffee.</p>
+                        <div class="product-bottom"><strong>38,000 MMK</strong><button class="button add-to-cart" data-id="dripper"
+                                data-name="Ceramic Dripper" data-price="38000">Add to basket</button>
                         </div>
                     </div>
                 </article>
-                <article class="product-card">
+                <article class="product-card" data-category="brewing" data-search="french press immersion coffee maker">
                     <div class="product-image equip-img-2"></div>
                     <div class="product-info">
                         <p class="eyebrow">IMMERSION</p>
                         <h3>French Press</h3>
-                        <p>A full-bodied brew with a straightforward method. Use a coarse grind and steep for four
-                            minutes.</p>
-                        <div class="product-bottom"><strong>$28.00</strong><button class="button add-to-cart"
-                                data-id="frenchpress" data-name="French Press" data-price="28">Add to basket</button>
+                        <p>A classic coffee maker for a rich and full-bodied brew.</p>
+                        <div class="product-bottom"><strong>48,000 MMK</strong><button class="button add-to-cart"
+                                data-id="frenchpress" data-name="French Press" data-price="48000">Add to basket</button>
                         </div>
                     </div>
                 </article>
-                <article class="product-card">
+                <article class="product-card" data-category="accessories" data-search="hand grinder coffee beans grinding">
                     <div class="product-image equip-img-3"></div>
                     <div class="product-info">
                         <p class="eyebrow">PRECISION</p>
                         <h3>Hand Grinder</h3>
-                        <p>Adjustable grinding for fresh coffee at home. Match the grind size to your brewing method.
-                        </p>
-                        <div class="product-bottom"><strong>$35.00</strong><button class="button add-to-cart"
-                                data-id="grinder" data-name="Hand Grinder" data-price="35">Add to basket</button></div>
+                        <p>Freshly grind your coffee beans with adjustable settings.</p>
+                        <div class="product-bottom"><strong>65,000 MMK</strong><button class="button add-to-cart" data-id="grinder"
+                                data-name="Hand Grinder" data-price="65000">Add to basket</button></div>
                     </div>
                 </article>
-                <article class="product-card">
+                <article class="product-card" data-category="brewing" data-search="gooseneck kettle pour control">
                     <div class="product-image equip-img-4"></div>
                     <div class="product-info">
                         <p class="eyebrow">CONTROL</p>
                         <h3>Gooseneck Kettle</h3>
-                        <p>A controlled pour for manual brewing. Pour slowly and evenly over the coffee bed.</p>
-                        <div class="product-bottom"><strong>$42.00</strong><button class="button add-to-cart"
-                                data-id="kettle" data-name="Gooseneck Kettle" data-price="42">Add to basket</button>
+                        <p>Designed for a steady and controlled pour when brewing coffee.</p>
+                        <div class="product-bottom"><strong>78,000 MMK</strong><button class="button add-to-cart" data-id="kettle"
+                                data-name="Gooseneck Kettle" data-price="78000">Add to basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessories" data-search="digital coffee scale weighing precision">
+                    <div class="product-image equip-img-5"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">PRECISION</p>
+                        <h3>Digital Coffee Scale</h3>
+                        <p>Measure coffee and water accurately for consistent brewing.</p>
+                        <div class="product-bottom"><strong>45,000 MMK</strong><button class="button add-to-cart"
+                                data-id="coffee-scale" data-name="Digital Coffee Scale" data-price="45000">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="brewing" data-search="cold brew maker glass coffee pitcher">
+                    <div class="product-image equip-img-6"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">COLD BREW</p>
+                        <h3>Cold Brew Maker</h3>
+                        <p>A glass pitcher with a filter for smooth homemade cold brew.</p>
+                        <div class="product-bottom"><strong>55,000 MMK</strong><button class="button add-to-cart"
+                                data-id="cold-brew" data-name="Cold Brew Maker" data-price="55000">Add to basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="accessories"
+                    data-search="milk frothing pitcher stainless steel latte art">
+                    <div class="product-image equip-img-7"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">MILK ART</p>
+                        <h3>Milk Frothing Pitcher</h3>
+                        <p>A stainless steel pitcher for steaming milk and creating latte art.</p>
+                        <div class="product-bottom"><strong>32,000 MMK</strong><button class="button add-to-cart"
+                                data-id="milk-pitcher" data-name="Milk Frothing Pitcher" data-price="32000">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-category="espresso" data-search="coffee tamper espresso barista tool">
+                    <div class="product-image equip-img-8"></div>
+                    <div class="product-info">
+                        <p class="eyebrow">ESPRESSO TOOLS</p>
+                        <h3>Coffee Tamper</h3>
+                        <p>An essential tool for evenly compressing ground espresso coffee.</p>
+                        <div class="product-bottom"><strong>35,000 MMK</strong><button class="button add-to-cart"
+                                data-id="coffee-tamper" data-name="Coffee Tamper" data-price="35000">Add to basket</button>
                         </div>
                     </div>
                 </article>
             </div>
         </section>
     </main>
-    <footer class="site-footer">
-        <div>
-            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
-            <p>Good coffee. Every day.</p>
+    <footer class="site-footer" id="footer-newsletter">
+    
+        <div class="footer-main">
+            <div class="footer-brand-col">
+                <a class="brand footer-brand" href="index.html">
+                    <img class="brand-mark" src="images/logo.png" alt="Bean Boutique Logo" />
+                    <span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span>
+                </a>
+                <p class="footer-desc">
+                    Small-batch specialty coffee, thoughtfully crafted brewing gear, and
+                    welcoming local coffee gatherings.
+                </p>
+                <div class="footer-socials" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+    
+            <div class="footer-col">
+                <h3>EXPLORE</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>SHOP &amp; INFO</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Basket</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col footer-contact-col">
+                <h3>GET IN TOUCH</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Yangon, Myanmar</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:contact@beanboutique.com">contact@beanboutique.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+959123456789">+95 9 123 456 789</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-        <div class="footer-links">
-            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
-                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
-                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
-                    class="fa-brands fa-instagram"></i></a>
+    
+        <div class="footer-bottom">
+            <small>© 2026 Bean Boutique. All rights reserved.</small>
+            <small>Brewed with care • <a href="privacy.html">Privacy Policy</a></small>
         </div>
-        <small>© 2026 Bean Boutique.</small>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Privacy notice">
         <p>

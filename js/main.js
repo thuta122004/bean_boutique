@@ -1,4 +1,3 @@
-/* Bean Boutique front-end prototype. Basket data is stored locally in the browser. */
 const CART_KEY = "beanBoutiqueCart";
 
 function readCart() {
@@ -19,7 +18,8 @@ function updateCartCount() {
     .forEach((el) => (el.textContent = count));
 }
 function money(value) {
-  return `$${Number(value).toFixed(2)}`;
+  const amount = Math.round(Number(value) || 0);
+  return `${amount.toLocaleString("en-US")} MMK`;
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -42,15 +42,19 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => {
       const cart = readCart();
       const id = button.dataset.id;
+      const price = Number(button.dataset.price);
       const existing = cart.find((item) => item.id === id);
-      if (existing) existing.quantity += 1;
-      else
+      if (existing) {
+        existing.quantity += 1;
+        existing.price = price;
+      } else {
         cart.push({
           id,
           name: button.dataset.name,
-          price: Number(button.dataset.price),
+          price,
           quantity: 1,
         });
+      }
       saveCart(cart);
       const original = button.textContent;
       button.textContent = "Added ✓";
@@ -62,24 +66,49 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  const cards = [
+    ...document.querySelectorAll("#coffee-products .product-card"),
+  ];
+  const filterButtons = [...document.querySelectorAll(".coffee-filter")];
   const search = document.querySelector("#product-search");
-  if (search) {
-    const cards = [
-      ...document.querySelectorAll("#coffee-products .product-card"),
-    ];
-    const noResults = document.querySelector(".no-results");
-    search.addEventListener("input", () => {
-      const term = search.value.trim().toLowerCase();
+  const noResults = document.querySelector(".no-results");
+
+  if (cards.length) {
+    let activeType = "all";
+
+    function applyCoffeeFilters() {
+      const term = search ? search.value.trim().toLowerCase() : "";
       let visible = 0;
+
       cards.forEach((card) => {
-        const match = (card.dataset.search + " " + card.textContent)
-          .toLowerCase()
-          .includes(term);
-        card.hidden = !match;
-        if (match) visible++;
+        const matchesType =
+          activeType === "all" || card.dataset.type === activeType;
+        const matchesSearch =
+          !term ||
+          (card.dataset.search + " " + card.textContent)
+            .toLowerCase()
+            .includes(term);
+        const show = matchesType && matchesSearch;
+        card.hidden = !show;
+        if (show) visible++;
       });
-      noResults.hidden = visible !== 0;
+
+      if (noResults) noResults.hidden = visible !== 0;
+    }
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeType = button.dataset.filter;
+        filterButtons.forEach((btn) =>
+          btn.classList.toggle("active", btn === button),
+        );
+        applyCoffeeFilters();
+      });
     });
+
+    if (search) {
+      search.addEventListener("input", applyCoffeeFilters);
+    }
   }
 
   const cartContainer = document.querySelector("#cart-items");
@@ -110,7 +139,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".plan-select").forEach((button) =>
     button.addEventListener("click", () => {
       const feedback = document.querySelector("#plan-feedback");
-      feedback.textContent = `${button.dataset.plan} selected. This prototype does not process subscription payments.`;
+      feedback.textContent = `${button.dataset.plan} selected.`;
     }),
   );
 
@@ -130,7 +159,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (checkout)
     checkout.addEventListener("click", () => {
       alert(
-        "Thank you for trying the Bean Boutique prototype. Online checkout and payments are not enabled.",
+        "Thank you for purchasing from the Bean Boutique.",
       );
     });
 });

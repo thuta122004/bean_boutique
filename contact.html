@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bean Boutique</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="coffee.html">Coffee</a><a
+                href="equipment.html">Equipment</a><a href="events.html">Events</a><a href="offers.html">Offers</a><a
+                class="active" href="contact.html">Contact</a><a href="about.html">About</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket
+                <span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero coffee-hero">
+            <div>
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h1>We’d love to <em>hear from you.</em></h1>
+                <p>Questions about a brew, a workshop or your basket? Reach out to our team.</p>
+            </div>
+        </section>
+
+        <section class="section location-section">
+            <div>
+                <p class="eyebrow">VISIT THE BOUTIQUE</p>
+                <h2>Find us in <em>Yangon.</em></h2>
+                <p>Stop by for a freshly brewed cup, equipment advice or to chat about upcoming tastings.</p>
+                <p><strong>Bean Boutique Coffee Shop</strong><br />Yangon, Myanmar</p>
+                <p><strong>Email:</strong> <a class="text-link"
+                        href="mailto:contact@beanboutique.com">contact@beanboutique.com</a></p>
+                <p><strong>Hours:</strong> Daily, 8:00 AM – 6:00 PM</p>
+            </div>
+            <div class="map-frame">
+                <iframe title="Map showing central Yangon"
+                    src="https://maps.google.com/maps?q=16.79,96.1625&z=14&output=embed" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section class="section form-section">
+            <div>
+                <p class="eyebrow">SEND A NOTE</p>
+                <h2>Start a <em>conversation.</em></h2>
+                <p>Fill out the form and your email application will open with your message ready to send.</p>
+            </div>
+            <form class="signup-form" id="contact-form">
+                <label for="contact-topic">Topic</label>
+                <select id="contact-topic" name="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option>Coffee & Brewing Questions</option>
+                    <option>Equipment & Orders</option>
+                    <option>Events & Workshops</option>
+                    <option>Subscriptions & General Feedback</option>
+                </select>
+                <div class="form-row">
+                    <div>
+                        <label for="contact-first-name">First name</label>
+                        <input id="contact-first-name" name="firstName" autocomplete="given-name" required>
+                    </div>
+                    <div>
+                        <label for="contact-last-name">Last name</label>
+                        <input id="contact-last-name" name="lastName" autocomplete="family-name" required>
+                    </div>
+                </div>
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required>
+                <label for="contact-message">Message</label>
+                <input id="contact-message" name="message" type="text" placeholder="How can we help?" required>
+                <button class="button" type="submit">Send by email</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer-newsletter">
+    
+        <div class="footer-main">
+            <div class="footer-brand-col">
+                <a class="brand footer-brand" href="index.html">
+                    <img class="brand-mark" src="images/logo.png" alt="Bean Boutique Logo" />
+                    <span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span>
+                </a>
+                <p class="footer-desc">
+                    Small-batch specialty coffee, thoughtfully crafted brewing gear, and
+                    welcoming local coffee gatherings.
+                </p>
+                <div class="footer-socials" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+    
+            <div class="footer-col">
+                <h3>EXPLORE</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>SHOP &amp; INFO</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Basket</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col footer-contact-col">
+                <h3>GET IN TOUCH</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Yangon, Myanmar</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:contact@beanboutique.com">contact@beanboutique.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+959123456789">+95 9 123 456 789</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <small>© 2026 Bean Boutique. All rights reserved.</small>
+            <small>Brewed with care • <a href="privacy.html">Privacy Policy</a></small>
+        </div>
+    </footer>
+
+    <div class="cookie-notice" role="region" aria-label="Privacy notice">
+        <p>
+            We use essential browser storage to remember your basket. No payment
+            details are collected.
+        </p>
+        <button class="cookie-accept">Got it</button>
+    </div>
+</body>
+
+</html>

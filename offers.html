@@ -11,14 +11,19 @@
 </head>
 
 <body>
-    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                alt="Bean Boutique Logo" /><span>BEAN
-                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
-            aria-label="Open navigation" aria-expanded="false">☰</button>
-        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a
-                href="coffee.html">Coffee</a><a href="equipment.html">Equipment</a><a href="events.html">Events</a><a
-                class="active" href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
-                    class="fa-solid fa-cart-shopping"></i> Basket <span class="cart-count">0</span></a></nav>
+    <header class="site-header">
+        <a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a href="coffee.html">Coffee</a><a
+                href="equipment.html">Equipment</a><a href="events.html">Events</a><a class="active" href="offers.html">Offers</a><a
+                href="contact.html">Contact</a><a href="about.html">About</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket
+                <span class="cart-count">0</span></a>
+        </nav>
     </header>
     <main>
         <section class="page-hero offers-hero">
@@ -83,23 +88,78 @@
             <form class="newsletter-form" id="newsletter-form"><label for="newsletter-email">Email address</label>
                 <div class="newsletter-row"><input id="newsletter-email" type="email" placeholder="you@example.com"
                         required><button class="button button-light" type="submit">Sign up</button></div>
-                <p class="form-note">Demo form: your email application will open to complete signup.</p>
             </form>
         </section>
     </main>
-    <footer class="site-footer">
-        <div>
-            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
-            <p>Good coffee. Every day.</p>
+    <footer class="site-footer" id="footer-newsletter">
+    
+        <div class="footer-main">
+            <div class="footer-brand-col">
+                <a class="brand footer-brand" href="index.html">
+                    <img class="brand-mark" src="images/logo.png" alt="Bean Boutique Logo" />
+                    <span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span>
+                </a>
+                <p class="footer-desc">
+                    Small-batch specialty coffee, thoughtfully crafted brewing gear, and
+                    welcoming local coffee gatherings.
+                </p>
+                <div class="footer-socials" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+    
+            <div class="footer-col">
+                <h3>EXPLORE</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>SHOP &amp; INFO</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Basket</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col footer-contact-col">
+                <h3>GET IN TOUCH</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Yangon, Myanmar</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:contact@beanboutique.com">contact@beanboutique.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+959123456789">+95 9 123 456 789</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-        <div class="footer-links">
-            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
-                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
-                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
-                    class="fa-brands fa-instagram"></i></a>
+    
+        <div class="footer-bottom">
+            <small>© 2026 Bean Boutique. All rights reserved.</small>
+            <small>Brewed with care • <a href="privacy.html">Privacy Policy</a></small>
         </div>
-        <small>© 2026 Bean Boutique.</small>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Privacy notice">
         <p>

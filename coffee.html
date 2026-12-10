@@ -11,14 +11,19 @@
 </head>
 
 <body>
-    <header class="site-header"><a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                alt="Bean Boutique Logo" /><span>BEAN
-                <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a><button class="menu-toggle"
-            aria-label="Open navigation" aria-expanded="false">☰</button>
-        <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active"
-                href="coffee.html">Coffee</a><a href="equipment.html">Equipment</a><a href="events.html">Events</a><a
-                href="offers.html">Offers</a><a class="cart-link" href="cart.html"><i
-                    class="fa-solid fa-cart-shopping"></i>Basket <span class="cart-count">0</span></a></nav>
+    <header class="site-header">
+        <a class="brand" href="index.html"><img class="brand-mark" src="images/logo.png"
+                alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a><a class="active" href="coffee.html">Coffee</a><a
+                href="equipment.html">Equipment</a><a href="events.html">Events</a><a href="offers.html">Offers</a><a
+                href="contact.html">Contact</a><a href="about.html">About</a><a class="cart-link" href="cart.html"><i
+                    class="fa-solid fa-cart-shopping"></i> Basket
+                <span class="cart-count">0</span></a>
+        </nav>
     </header>
     <main>
         <section class="page-hero coffee-hero">
@@ -38,47 +43,116 @@
                         type="search" placeholder="Try “chocolate” or “espresso”"><span class="search-hint">Type to
                         filter the catalogue</span></div>
             </div>
+            <div class="coffee-filters" role="group" aria-label="Filter coffees by temperature">
+                <button type="button" class="coffee-filter active" data-filter="all">All Coffee</button>
+                <button type="button" class="coffee-filter" data-filter="hot">Hot</button>
+                <button type="button" class="coffee-filter" data-filter="cold">Cold</button>
+            </div>
             <div class="product-grid" id="coffee-products">
-                <article class="product-card" data-search="house blend chocolate caramel balanced espresso">
-                    <div class="product-image coffee-img-1"><span class="product-tag">BESTSELLER</span></div>
-                    <div class="product-info">
-                        <p class="eyebrow">SIGNATURE BLEND</p>
-                        <h3>House No. 01</h3>
-                        <p>Chocolate, caramel and a smooth, balanced finish. A dependable everyday espresso.</p>
-                        <div class="product-bottom"><strong>$14.00</strong><button class="button add-to-cart"
-                                data-id="house01" data-name="House No. 01" data-price="14">Add to basket</button></div>
+                <article class="product-card" data-type="cold" data-search="caramel latte espresso milk sweet hot iced">
+                    <div class="product-image coffee-img-1">
+                        <span class="product-tag">BESTSELLER</span>
+                        <span class="type-tag type-iced">ICED</span>
                     </div>
-                </article>
-                <article class="product-card" data-search="ethiopia single origin floral citrus filter coffee">
-                    <div class="product-image coffee-img-2"></div>
                     <div class="product-info">
-                        <p class="eyebrow">SINGLE ORIGIN</p>
-                        <h3>Ethiopia — Yirgacheffe</h3>
-                        <p>Floral aromatics, bright citrus and a delicate tea-like body. Lovely as a filter brew.</p>
-                        <div class="product-bottom"><strong>$18.00</strong><button class="button add-to-cart"
-                                data-id="ethiopia" data-name="Ethiopia — Yirgacheffe" data-price="18">Add to
-                                basket</button></div>
-                    </div>
-                </article>
-                <article class="product-card" data-search="brazil nutty cocoa low acidity espresso">
-                    <div class="product-image coffee-img-3"></div>
-                    <div class="product-info">
-                        <p class="eyebrow">SINGLE ORIGIN</p>
-                        <h3>Brazil — Cerrado</h3>
-                        <p>Sweet cocoa and roasted hazelnut with gentle acidity. Excellent in milk-based drinks.</p>
-                        <div class="product-bottom"><strong>$16.00</strong><button class="button add-to-cart"
-                                data-id="brazil" data-name="Brazil — Cerrado" data-price="16">Add to basket</button>
+                        <p class="eyebrow">SWEET & CREAMY</p>
+                        <h3>Caramel Latte</h3>
+                        <p>Smooth espresso blended with creamy milk and rich caramel sweetness.</p>
+                        <div class="product-bottom"><strong>8,500 MMK</strong><button class="button add-to-cart"
+                                data-id="caramel-latte" data-name="Caramel Latte" data-price="8500">Add to basket</button>
                         </div>
                     </div>
                 </article>
-                <article class="product-card" data-search="decaf smooth caramel cocoa evening">
-                    <div class="product-image coffee-img-4"></div>
+                <article class="product-card" data-type="hot" data-search="classic cappuccino espresso milk foam hot">
+                    <div class="product-image coffee-img-2">
+                        <span class="type-tag type-hot">HOT</span>
+                    </div>
                     <div class="product-info">
-                        <p class="eyebrow">DECAF</p>
-                        <h3>Evening Blend</h3>
-                        <p>Comforting caramel and cocoa notes, crafted for a slower cup at any time of day.</p>
-                        <div class="product-bottom"><strong>$15.00</strong><button class="button add-to-cart"
-                                data-id="evening" data-name="Evening Blend" data-price="15">Add to basket</button></div>
+                        <p class="eyebrow">CLASSIC FAVOURITE</p>
+                        <h3>Classic Cappuccino</h3>
+                        <p>A beautiful balance of rich espresso, steamed milk and soft milk foam.</p>
+                        <div class="product-bottom"><strong>7,500 MMK</strong><button class="button add-to-cart"
+                                data-id="cappuccino" data-name="Classic Cappuccino" data-price="7500">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="cold" data-search="coconut cream iced coffee espresso coconut milk creamy">
+                    <div class="product-image coffee-img-3">
+                        <span class="type-tag type-iced">ICED</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">TROPICAL & CREAMY</p>
+                        <h3>Coconut Iced Coffee</h3>
+                        <p>Espresso blended with coconut milk and a smooth coconut cream topping.</p>
+                        <div class="product-bottom"><strong>9,000 MMK</strong><button class="button add-to-cart"
+                                data-id="coconut-cream" data-name="Coconut Iced Coffee" data-price="9000">Add to
+                                basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="cold" data-search="iced americano espresso cold water black coffee">
+                    <div class="product-image coffee-img-4">
+                        <span class="type-tag type-iced">ICED</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">FRESH & SIMPLE</p>
+                        <h3>Iced Americano</h3>
+                        <p>Bold espresso poured over cold water and ice for a refreshing coffee moment.</p>
+                        <div class="product-bottom"><strong>6,500 MMK</strong><button class="button add-to-cart"
+                                data-id="iced-americano" data-name="Iced Americano" data-price="6500">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="hot" data-search="chocolate mocha espresso milk cocoa hot">
+                    <div class="product-image coffee-img-5">
+                        <span class="type-tag type-hot">HOT</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">CHOCOLATE LOVERS</p>
+                        <h3>Chocolate Mocha</h3>
+                        <p>Rich espresso meets smooth chocolate and steamed milk in one lovely cup.</p>
+                        <div class="product-bottom"><strong>9,000 MMK</strong><button class="button add-to-cart"
+                                data-id="chocolate-mocha" data-name="Chocolate Mocha" data-price="9000">Add to
+                                basket</button></div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="cold" data-search="matcha latte green tea milk iced">
+                    <div class="product-image coffee-img-6">
+                        <span class="type-tag type-iced">ICED</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">A GREEN MOMENT</p>
+                        <h3>Matcha Latte</h3>
+                        <p>Fine Japanese matcha blended with creamy milk for a smooth, earthy taste.</p>
+                        <div class="product-bottom"><strong>8,500 MMK</strong><button class="button add-to-cart"
+                                data-id="matcha-latte" data-name="Matcha Latte" data-price="8500">Add to basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="hot" data-search="flat white espresso milk hot coffee">
+                    <div class="product-image coffee-img-7">
+                        <span class="type-tag type-hot">HOT</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">SMOOTH & RICH</p>
+                        <h3>Flat White</h3>
+                        <p>Double espresso with silky steamed milk and a delicate layer of microfoam.</p>
+                        <div class="product-bottom"><strong>7,500 MMK</strong><button class="button add-to-cart"
+                                data-id="flat-white" data-name="Flat White" data-price="7500">Add to basket</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card" data-type="cold" data-search="spanish latte espresso condensed milk iced">
+                    <div class="product-image coffee-img-8">
+                        <span class="type-tag type-iced">ICED</span>
+                    </div>
+                    <div class="product-info">
+                        <p class="eyebrow">CUSTOMER FAVOURITE</p>
+                        <h3>Spanish Latte</h3>
+                        <p>Espresso, creamy milk and condensed milk for a beautifully sweet finish.</p>
+                        <div class="product-bottom"><strong>9,000 MMK</strong><button class="button add-to-cart"
+                                data-id="spanish-latte" data-name="Spanish Latte" data-price="9000">Add to
+                                basket</button></div>
                     </div>
                 </article>
             </div>
@@ -92,19 +166,75 @@
             </div><a class="button button-light" href="events.html">Book a tasting</a>
         </section>
     </main>
-    <footer class="site-footer">
-        <div>
-            <a class="brand footer-brand" href="index.html"><img class="brand-mark" src="images/logo.png"
-                    alt="Bean Boutique Logo" /><span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span></a>
-            <p>Good coffee. Every day.</p>
+    <footer class="site-footer" id="footer-newsletter">
+    
+        <div class="footer-main">
+            <div class="footer-brand-col">
+                <a class="brand footer-brand" href="index.html">
+                    <img class="brand-mark" src="images/logo.png" alt="Bean Boutique Logo" />
+                    <span>BEAN <em>BOUTIQUE</em><small>COFFEE • CRAFT</small></span>
+                </a>
+                <p class="footer-desc">
+                    Small-batch specialty coffee, thoughtfully crafted brewing gear, and
+                    welcoming local coffee gatherings.
+                </p>
+                <div class="footer-socials" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+    
+            <div class="footer-col">
+                <h3>EXPLORE</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee</a></li>
+                    <li><a href="equipment.html">Equipment</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col">
+                <h3>SHOP &amp; INFO</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Basket</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-col footer-contact-col">
+                <h3>GET IN TOUCH</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <span>Yangon, Myanmar</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:contact@beanboutique.com">contact@beanboutique.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+959123456789">+95 9 123 456 789</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-        <div class="footer-links">
-            <a href="coffee.html">Coffee</a><a href="events.html">Events</a><a href="offers.html">Subscriptions</a><a
-                href="mailto:contact@beanboutique.com">Contact <i class="fa-solid fa-phone"></i></a><a
-                href="https://www.instagram.com/" aria-label="Instagram">Instagram <i
-                    class="fa-brands fa-instagram"></i></a>
+    
+        <div class="footer-bottom">
+            <small>© 2026 Bean Boutique. All rights reserved.</small>
+            <small>Brewed with care • <a href="privacy.html">Privacy Policy</a></small>
         </div>
-        <small>© 2026 Bean Boutique.</small>
     </footer>
     <div class="cookie-notice" role="region" aria-label="Privacy notice">
         <p>
