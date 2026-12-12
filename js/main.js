@@ -158,9 +158,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const checkout = document.querySelector("#checkout-button");
   if (checkout)
     checkout.addEventListener("click", () => {
-      alert(
-        "Thank you for purchasing from the Bean Boutique.",
-      );
+      alert("Thank you for purchasing from the Bean Boutique.");
     });
 });
 
@@ -224,4 +222,57 @@ function changeQuantity(id, amount) {
   item.quantity += amount;
   saveCart(cart.filter((product) => product.quantity > 0));
   renderCart();
+}
+
+const rssContainer = document.getElementById("rss-feed-list");
+if (rssContainer) {
+  const feedUrl = encodeURIComponent("https://feeds.feedburner.com/Sprudge");
+  fetch(`https://api.rss2json.com/v1/api.json?rss_url=${feedUrl}`)
+    .then((res) => res.json())
+    .then((data) => {
+      const items = (data.items || []).slice(0, 4);
+      if (!items.length) {
+        rssContainer.textContent = "No feed items available right now.";
+        return;
+      }
+      rssContainer.innerHTML = items
+        .map(
+          (item) =>
+            `<article class="rss-item"><a href="${item.link}" target="_blank" rel="noopener">${item.title}</a></article>`,
+        )
+        .join("");
+    })
+    .catch(() => {
+      rssContainer.textContent = "Unable to load RSS feed.";
+    });
+}
+
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement(
+    {
+      pageLanguage: "en",
+      includedLanguages: "en,my,th,ja,ko,zh-CN,fr,es",
+    },
+    "google_translate_element",
+  );
+}
+const translateBox = document.getElementById("google_translate_element");
+if (translateBox) {
+  const cleanLabels = () => {
+    const myOption = translateBox.querySelector('option[value="my"]');
+    if (myOption && myOption.textContent.includes("(...)")) {
+      myOption.textContent = "မြန်မာ";
+    }
+
+    const zhOption = translateBox.querySelector('option[value="zh-CN"]');
+    if (zhOption && zhOption.textContent.includes("(")) {
+      zhOption.textContent = "တရုတ်";
+    }
+  };
+
+  cleanLabels();
+  new MutationObserver(cleanLabels).observe(translateBox, {
+    childList: true,
+    subtree: true,
+  });
 }

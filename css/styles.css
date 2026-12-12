@@ -420,7 +420,6 @@ h2 em {
   display: block;
 }
 
-/* Top Newsletter Strip */
 .footer-newsletter {
   background: var(--brown);
   padding: 64px 7%;
@@ -489,7 +488,6 @@ h2 em {
   color: #1c140e;
 }
 
-/* Main Footer Columns */
 .footer-main {
   padding: 60px 7% 44px;
   display: grid;
@@ -589,7 +587,6 @@ h2 em {
   flex-shrink: 0;
 }
 
-/* Bottom Bar */
 .footer-bottom {
   padding: 20px 7% 26px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -613,6 +610,88 @@ h2 em {
 
 .footer-bottom a:hover {
   color: #fffdf9;
+}
+
+.rss-section {
+  background: var(--paper);
+}
+
+#rss-feed-list {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.rss-item {
+  border: 1px solid var(--line);
+  background: white;
+  padding: 20px 22px;
+  border-radius: 2px;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+
+.rss-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--brown);
+  box-shadow: 0 10px 24px #33271f10;
+}
+
+.rss-item a {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--ink);
+  display: inline-block;
+  line-height: 1.3;
+}
+
+.rss-item a:hover {
+  color: var(--brown);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+#google_translate_element {
+  flex-shrink: 0;
+}
+
+#google_translate_element .goog-te-gadget {
+  font-family: var(--sans) !important;
+  font-size: 0 !important;
+  color: transparent !important;
+}
+
+#google_translate_element .goog-te-gadget span,
+.goog-te-banner-frame,
+.skiptranslate > iframe {
+  display: none !important;
+}
+
+#google_translate_element select.goog-te-combo {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--ink);
+  background-color: white;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 7px 10px;
+  cursor: pointer;
+  outline: none;
+}
+
+#google_translate_element select.goog-te-combo:focus {
+  border-color: var(--brown);
+  box-shadow: 0 0 0 3px #72513d18;
+}
+
+body {
+  top: 0 !important;
 }
 
 @media (max-width: 1000px) {
@@ -644,6 +723,27 @@ h2 em {
     padding: 18px 6% 24px;
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  #rss-feed-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .rss-item {
+    padding: 16px;
+  }
+
+  .rss-item a {
+    font-size: 1.05rem;
+  }
+
+  #google_translate_element {
+    margin-top: 8px;
+  }
+
+  #google_translate_element select.goog-te-combo {
+    width: 100%;
   }
 }
 .cookie-notice {
