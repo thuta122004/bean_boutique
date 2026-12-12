@@ -148,10 +148,10 @@ select {
   color: var(--ink);
 }
 .hero {
-  min-height: 610px;
+  min-height: 85.7vh;
   background:
     linear-gradient(90deg, rgba(30, 23, 18, 0.78), rgba(30, 23, 18, 0.12)),
-    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2000&q=85")
+    url("../images/home_hero.jpg")
       center/cover;
   display: flex;
   align-items: center;
@@ -310,13 +310,13 @@ h2 em {
   color: white;
 }
 .feature-coffee {
-  background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80");
+  background-image: url("../images/coffee_collection.jpg");
 }
 .feature-equipment {
-  background-image: url("https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=900&q=80");
+  background-image: url("../images/show_equipment.jpg");
 }
 .feature-events {
-  background-image: url("https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80");
+  background-image: url("../images/explore_events.jpg");
 }
 .split-section {
   display: grid;
@@ -327,7 +327,7 @@ h2 em {
 }
 .split-image {
   min-height: 480px;
-  background: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1100&q=85")
+  background: url("../images/our_approach.jpg")
     center/cover;
   border-radius: 2px;
 }
@@ -389,17 +389,17 @@ h2 em {
 .social-one {
   background-image:
     linear-gradient(#0003, #0003),
-    url("https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=80");
+    url("../images/coffee_moments.jpg");
 }
 .social-two {
   background-image:
     linear-gradient(#0003, #0003),
-    url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=700&q=80");
+    url("../images/freshly_brewed.jpg");
 }
 .social-three {
   background-image:
     linear-gradient(#0003, #0003),
-    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=80");
+    url("../images/slow_down.jpg");
 }
 .sr-only {
   position: absolute;
@@ -776,7 +776,7 @@ body {
   white-space: nowrap;
 }
 .page-hero {
-  min-height: 390px;
+  min-height: 90vh;
   padding: 7%;
   display: flex;
   align-items: center;
@@ -800,19 +800,28 @@ body {
   max-width: 480px;
 }
 .coffee-hero {
-  background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("../images/coffee_hero.jpg");
 }
 .equipment-hero {
-  background-image: url("https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("../images/equipment_hero.jpg");
 }
 .events-hero {
-  background-image: url("https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("../images/event_hero.jpg");
 }
 .cart-hero {
-  background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("../images/cart_hero.avif");
 }
 .offers-hero {
-  background-image: url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=85");
+  background-image: url("../images/offer_hero.jpg");
+}
+.about-hero {
+  background-image: url("../images/about_hero.jpg ");
+}
+.contact-hero {
+  background-image: url("../images/contact_hero.jpg ");
+}
+.privacy-hero {
+  background-image: url("../images/privacy_hero.jpg ");
 }
 .section-heading {
   display: flex;
