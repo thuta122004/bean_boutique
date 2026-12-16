@@ -661,91 +661,61 @@ h2 em {
   flex-shrink: 0;
 }
 
-#google_translate_element .goog-te-gadget {
-  font-family: var(--sans) !important;
-  font-size: 0 !important;
-  color: transparent !important;
-}
-
-#google_translate_element .goog-te-gadget span,
 .goog-te-banner-frame,
-.skiptranslate > iframe {
+.skiptranslate > iframe,
+body > .skiptranslate {
   display: none !important;
-}
-
-#google_translate_element select.goog-te-combo {
-  font-family: var(--sans);
-  font-size: 0.78rem;
-  color: var(--ink);
-  background-color: white;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  padding: 7px 10px;
-  cursor: pointer;
-  outline: none;
-}
-
-#google_translate_element select.goog-te-combo:focus {
-  border-color: var(--brown);
-  box-shadow: 0 0 0 3px #72513d18;
 }
 
 body {
   top: 0 !important;
 }
 
-@media (max-width: 1000px) {
-  .footer-main {
-    grid-template-columns: repeat(2, 1fr);
-  }
+#google_translate_element .goog-te-gadget {
+  font-family: var(--sans, system-ui, sans-serif) !important;
+  font-size: 0 !important;
+  line-height: 1;
+  color: transparent !important;
 }
 
-@media (max-width: 720px) {
-  .footer-newsletter {
-    padding: 48px 6%;
-  }
-
-  .footer-newsletter-form {
-    flex-direction: column;
-  }
-
-  .footer-newsletter-form .button {
-    width: 100%;
-  }
-
-  .footer-main {
-    grid-template-columns: 1fr;
-    padding: 44px 6% 32px;
-    gap: 28px;
-  }
-
-  .footer-bottom {
-    padding: 18px 6% 24px;
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  #rss-feed-list {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
-  .rss-item {
-    padding: 16px;
-  }
-
-  .rss-item a {
-    font-size: 1.05rem;
-  }
-
-  #google_translate_element {
-    margin-top: 8px;
-  }
-
-  #google_translate_element select.goog-te-combo {
-    width: 100%;
-  }
+#google_translate_element .goog-te-gadget > span:not(:has(select)),
+#google_translate_element .goog-te-gadget .goog-logo-link {
+  display: none !important;
 }
+
+#google_translate_element .goog-te-gadget > span:has(select) {
+  display: inline-block !important;
+  font-size: 0 !important;
+}
+
+#google_translate_element select.goog-te-combo {
+  font-family: var(--sans, system-ui, sans-serif);
+  font-size: 0.78rem;
+  line-height: 1.2;
+  color: var(--ink, #1f1a17);
+  background-color: #ffffff;
+  border: 1px solid var(--line, #d6cfc7);
+  border-radius: 2px;
+  padding: 7px 26px 7px 10px;
+  max-width: 165px;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23555' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+}
+
+#google_translate_element select.goog-te-combo:hover {
+  border-color: var(--brown, #72513d);
+}
+
+#google_translate_element select.goog-te-combo:focus {
+  border-color: var(--brown, #72513d);
+  box-shadow: 0 0 0 3px #72513d18;
+}
+
 .cookie-notice {
   position: fixed;
   bottom: 15px;
@@ -1269,6 +1239,9 @@ body {
   .site-header {
     padding: 0 5%;
   }
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 @media (max-width: 720px) {
   .announcement {
@@ -1428,6 +1401,51 @@ body {
   }
   .cookie-notice p {
     font-size: 0.65rem;
+  }
+  .footer-newsletter {
+    padding: 48px 6%;
+  }
+
+  .footer-newsletter-form {
+    flex-direction: column;
+  }
+
+  .footer-newsletter-form .button {
+    width: 100%;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    padding: 44px 6% 32px;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    padding: 18px 6% 24px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #rss-feed-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .rss-item {
+    padding: 16px;
+  }
+
+  .rss-item a {
+    font-size: 1.05rem;
+  }
+
+  #google_translate_element {
+    margin-top: 0;
+  }
+
+  #google_translate_element select.goog-te-combo {
+    width: auto;
+    max-width: 155px;
   }
 }
 @media (max-width: 390px) {

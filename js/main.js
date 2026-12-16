@@ -256,23 +256,76 @@ function googleTranslateElementInit() {
     "google_translate_element",
   );
 }
-const translateBox = document.getElementById("google_translate_element");
-if (translateBox) {
-  const cleanLabels = () => {
-    const myOption = translateBox.querySelector('option[value="my"]');
-    if (myOption && myOption.textContent.includes("(...)")) {
-      myOption.textContent = "မြန်မာ";
-    }
 
-    const zhOption = translateBox.querySelector('option[value="zh-CN"]');
-    if (zhOption && zhOption.textContent.includes("(")) {
-      zhOption.textContent = "တရုတ်";
+document.addEventListener("DOMContentLoaded", () => {
+  const translateBox = document.getElementById("google_translate_element");
+  if (!translateBox) return;
+
+  const englishLabels = {
+    en: "English",
+    my: "Myanmar",
+    th: "Thai",
+    ja: "Japanese",
+    ko: "Korean",
+    "zh-CN": "Chinese",
+    fr: "French",
+    es: "Spanish",
+  };
+
+  let isUpdating = false;
+
+  const applyLabels = () => {
+    if (isUpdating) return false;
+    const select = translateBox.querySelector("select.goog-te-combo");
+    if (!select || select.options.length < 2) return false;
+
+    isUpdating = true;
+    try {
+      const placeholderOption =
+        select.querySelector('option[value=""]') || select.options[0];
+      if (
+        placeholderOption &&
+        placeholderOption.textContent !== "Choose Language"
+      ) {
+        placeholderOption.textContent = "Choose Language";
+      }
+
+      Object.entries(englishLabels).forEach(([langCode, label]) => {
+        const option = select.querySelector(`option[value="${langCode}"]`);
+        if (option && option.textContent !== label) {
+          option.textContent = label;
+        }
+      });
+
+      select.style.opacity = "1";
+      return true;
+    } finally {
+      isUpdating = false;
     }
   };
 
-  cleanLabels();
-  new MutationObserver(cleanLabels).observe(translateBox, {
-    childList: true,
-    subtree: true,
+  let attempts = 0;
+  const timer = setInterval(() => {
+    attempts += 1;
+    const select = translateBox.querySelector("select.goog-te-combo");
+    if (select && !select.dataset.labelsReady) {
+      select.style.opacity = "0";
+    }
+
+    if (applyLabels()) {
+      const readySelect = translateBox.querySelector("select.goog-te-combo");
+      if (readySelect) readySelect.dataset.labelsReady = "1";
+      clearInterval(timer);
+    } else if (attempts >= 200) {
+      const fallbackSelect = translateBox.querySelector("select.goog-te-combo");
+      if (fallbackSelect) fallbackSelect.style.opacity = "1";
+      clearInterval(timer);
+    }
+  }, 50);
+
+  translateBox.addEventListener("change", () => {
+    const select = translateBox.querySelector("select.goog-te-combo");
+    if (select) select.style.opacity = "0";
+    setTimeout(applyLabels, 120);
   });
-}
+});
