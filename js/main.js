@@ -329,3 +329,46 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(applyLabels, 120);
   });
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const modal = document.getElementById("welcome-modal");
+  if (!modal) return;
+
+  const STORAGE_KEY = "beanBoutiqueWelcomeSeen";
+  const closeBtn = modal.querySelector(".welcome-modal-close");
+  const dismissBtn = modal.querySelector(".welcome-modal-dismiss");
+  const form = document.getElementById("welcome-modal-form");
+  const successBox = document.getElementById("welcome-modal-success");
+
+  const closeModal = () => {
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    localStorage.setItem(STORAGE_KEY, "true");
+  };
+
+  if (!localStorage.getItem(STORAGE_KEY)) {
+    setTimeout(() => {
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    }, 1500);
+  }
+
+  closeBtn?.addEventListener("click", closeModal);
+  dismissBtn?.addEventListener("click", closeModal);
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    localStorage.setItem(STORAGE_KEY, "true");
+    form.hidden = true;
+    dismissBtn.hidden = true;
+    successBox.hidden = false;
+  });
+});

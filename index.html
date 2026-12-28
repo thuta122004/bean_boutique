@@ -147,7 +147,7 @@
         </form>
       </div>
     </div>
-  
+
     <div class="footer-main">
       <div class="footer-brand-col">
         <a class="brand footer-brand" href="index.html">
@@ -170,7 +170,7 @@
           </a>
         </div>
       </div>
-  
+
       <div class="footer-col">
         <h3>EXPLORE</h3>
         <ul>
@@ -181,7 +181,7 @@
           <li><a href="offers.html">Offers</a></li>
         </ul>
       </div>
-  
+
       <div class="footer-col">
         <h3>SHOP &amp; INFO</h3>
         <ul>
@@ -191,7 +191,7 @@
           <li><a href="privacy.html">Privacy Policy</a></li>
         </ul>
       </div>
-  
+
       <div class="footer-col footer-contact-col">
         <h3>GET IN TOUCH</h3>
         <ul>
@@ -210,12 +210,43 @@
         </ul>
       </div>
     </div>
-  
+
     <div class="footer-bottom">
       <small>© 2026 Bean Boutique. All rights reserved.</small>
       <small>Brewed with care • <a href="privacy.html">Privacy Policy</a></small>
     </div>
   </footer>
+
+  <div class="welcome-modal-backdrop" id="welcome-modal" role="dialog" aria-modal="true"
+    aria-labelledby="welcome-modal-title" hidden>
+    <div class="welcome-modal">
+      <button type="button" class="welcome-modal-close" aria-label="Close welcome offer">&times;</button>
+      <div class="welcome-modal-image" role="img" aria-label="Freshly brewed specialty coffee"></div>
+      <div class="welcome-modal-body">
+        <p class="eyebrow">WELCOME TO BEAN BOUTIQUE</p>
+        <h2 id="welcome-modal-title">Enjoy <em>15% off</em> your first order.</h2>
+        <p>
+          Join our coffee community for small-batch roast drops, brewing tips, and an instant welcome code for your
+          first
+          bag or brewing kit.
+        </p>
+
+        <form class="welcome-modal-form" id="welcome-modal-form">
+          <label class="sr-only" for="welcome-email">Email address</label>
+          <input id="welcome-email" type="email" placeholder="Enter your email address" required />
+          <button class="button" type="submit">Claim 15% Off</button>
+        </form>
+
+        <div class="welcome-modal-success" id="welcome-modal-success" hidden>
+          <p>Welcome aboard! Use code <strong>FIRSTBREW15</strong> at checkout.</p>
+          <a class="button" href="coffee.html">Shop Coffee</a>
+        </div>
+
+        <button type="button" class="welcome-modal-dismiss">No thanks, I’ll just browse</button>
+      </div>
+    </div>
+  </div>
+
   <div class="cookie-notice" role="region" aria-label="Privacy notice">
     <p>
       We use essential browser storage to remember your basket. No payment
